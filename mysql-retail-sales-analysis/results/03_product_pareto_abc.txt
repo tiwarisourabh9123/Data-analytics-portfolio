@@ -1,0 +1,59 @@
++--------------+----------------------------+----------------+---------+----------------+-----------+
+| revenue_rank | product_name               | category       | revenue | cumulative_pct | abc_class |
++--------------+----------------------------+----------------+---------+----------------+-----------+
+|            1 | Air Fryer 4L               | Home & Kitchen | 2932839 |           10.8 | A         |
+|            2 | Non-stick Cookware Set     | Home & Kitchen | 2828400 |           21.2 | A         |
+|            3 | Mixer Grinder              | Home & Kitchen | 1803094 |           27.8 | A         |
+|            4 | Football Size 5            | Sports         | 1682097 |           34.0 | A         |
+|            5 | Gaming Mouse               | Electronics    | 1494286 |           39.5 | A         |
+|            6 | Mechanical Keyboard        | Electronics    | 1173009 |           43.8 | A         |
+|            7 | Beard Trimmer              | Beauty         | 1124190 |           48.0 | A         |
+|            8 | Smart Watch                | Electronics    | 1058727 |           51.8 | A         |
+|            9 | Bluetooth Speaker          | Electronics    |  829773 |           54.9 | A         |
+|           10 | Perfume 100ml              | Beauty         |  741328 |           57.6 | A         |
+|           11 | Wireless Earbuds           | Electronics    |  670584 |           60.1 | A         |
+|           12 | Yoga Mat                   | Sports         |  635638 |           62.4 | A         |
+|           13 | LED Table Lamp             | Home & Kitchen |  631359 |           64.7 | A         |
+|           14 | Webcam Full HD             | Electronics    |  627444 |           67.1 | A         |
+|           15 | Backpack 30L               | Fashion        |  538855 |           69.0 | A         |
+|           16 | Fitness Tracker            | Sports         |  534753 |           71.0 | B         |
+|           17 | Hooded Sweatshirt          | Fashion        |  498649 |           72.8 | B         |
+|           18 | Running Shoes              | Fashion        |  491171 |           74.6 | B         |
+|           19 | USB-C Charger 65W          | Electronics    |  470382 |           76.4 | B         |
+|           20 | Slim Fit Jeans             | Fashion        |  434848 |           78.0 | B         |
+|           21 | Vacuum Flask 1L            | Home & Kitchen |  418940 |           79.5 | B         |
+|           22 | Power Bank 20000mAh        | Electronics    |  375878 |           80.9 | B         |
+|           23 | Storage Container Set      | Home & Kitchen |  365234 |           82.2 | B         |
+|           24 | Leather Wallet             | Fashion        |  338075 |           83.5 | B         |
+|           25 | Business Strategy Handbook | Books          |  329433 |           84.7 | B         |
+|           26 | Sunglasses                 | Fashion        |  320375 |           85.9 | B         |
+|           27 | Hair Dryer                 | Beauty         |  308798 |           87.0 | B         |
+|           28 | Electric Kettle            | Home & Kitchen |  260785 |           88.0 | B         |
+|           29 | Cookbook Classics          | Books          |  258240 |           88.9 | B         |
+|           30 | Dumbbell Set 10kg          | Sports         |  248539 |           89.8 | B         |
+|           31 | Badminton Racket Pair      | Sports         |  247708 |           90.7 | C         |
+|           32 | Sunscreen SPF 50           | Beauty         |  240789 |           91.6 | C         |
+|           33 | Water Bottle 1L            | Sports         |  235190 |           92.5 | C         |
+|           34 | Resistance Bands           | Sports         |  233498 |           93.4 | C         |
+|           35 | Formal Shirt               | Fashion        |  204675 |           94.1 | C         |
+|           36 | Bedsheet Set               | Home & Kitchen |  195790 |           94.8 | C         |
+|           37 | Vitamin C Serum            | Beauty         |  181632 |           95.5 | C         |
+|           38 | Mystery Novel Box Set      | Books          |  171086 |           96.1 | C         |
+|           39 | Data Analysis with SQL     | Books          |  163064 |           96.7 | C         |
+|           40 | Face Wash Combo            | Beauty         |  152914 |           97.3 | C         |
+|           41 | Personal Finance Basics    | Books          |  130316 |           97.8 | C         |
+|           42 | Hair Oil 500ml             | Beauty         |  122210 |           98.2 | C         |
+|           43 | Moisturiser 200ml          | Beauty         |  107847 |           98.6 | C         |
+|           44 | Kids Story Collection      | Books          |   87608 |           98.9 | C         |
+|           45 | Python for Beginners       | Books          |   85767 |           99.2 | C         |
+|           46 | Productivity Journal       | Books          |   80651 |           99.5 | C         |
+|           47 | Cotton T-Shirt             | Fashion        |   77710 |           99.8 | C         |
+|           48 | Skipping Rope              | Sports         |   46225 |          100.0 | C         |
++--------------+----------------------------+----------------+---------+----------------+-----------+
++-----------+----------+-------------------+
+| abc_class | products | revenue_share_pct |
++-----------+----------+-------------------+
+| A         |       15 |              69.0 |
+| B         |       15 |              20.8 |
+| C         |       18 |              10.2 |
++-----------+----------+-------------------+

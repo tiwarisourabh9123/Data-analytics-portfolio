@@ -1,0 +1,14 @@
++------------------------+------------------------+-----------------+-------------+-------+
+| product_a              | product_b              | orders_together | support_pct | lift  |
++------------------------+------------------------+-----------------+-------------+-------+
+| Wireless Earbuds       | Power Bank 20000mAh    |              84 |        1.18 | 16.76 |
+| Smart Watch            | USB-C Charger 65W      |             124 |        1.75 | 16.26 |
+| Data Analysis with SQL | Python for Beginners   |              75 |        1.06 | 15.79 |
+| Running Shoes          | Water Bottle 1L        |              90 |        1.27 | 15.24 |
+| Hair Dryer             | Hair Oil 500ml         |              80 |        1.13 | 14.43 |
+| Vitamin C Serum        | Sunscreen SPF 50       |             134 |        1.89 | 13.95 |
+| Mixer Grinder          | Storage Container Set  |             250 |        3.52 | 10.30 |
+| Gaming Mouse           | Mechanical Keyboard    |             267 |        3.76 |  8.93 |
+| Yoga Mat               | Resistance Bands       |             432 |        6.08 |  7.08 |
+| Air Fryer 4L           | Non-stick Cookware Set |             208 |        2.93 |  7.07 |
++------------------------+------------------------+-----------------+-------------+-------+

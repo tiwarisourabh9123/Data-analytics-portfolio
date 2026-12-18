@@ -1,0 +1,28 @@
++---------------+-----------+---------+----------------------+
+| state         | customers | revenue | revenue_per_customer |
++---------------+-----------+---------+----------------------+
+| Maharashtra   |       242 | 5472337 |                22613 |
+| Delhi         |       172 | 4190655 |                24364 |
+| Karnataka     |       123 | 3333525 |                27102 |
+| Uttar Pradesh |       113 | 2681805 |                23733 |
+| Telangana     |        90 | 2163203 |                24036 |
+| Gujarat       |        76 | 2005572 |                26389 |
+| West Bengal   |        66 | 1616397 |                24491 |
+| Tamil Nadu    |        86 | 1558574 |                18123 |
++---------------+-----------+---------+----------------------+
++----------------+------------+---------+
+| state          | top_city   | revenue |
++----------------+------------+---------+
+| Delhi          | Delhi      | 4190655 |
+| Maharashtra    | Mumbai     | 3445480 |
+| Karnataka      | Bengaluru  | 3333525 |
+| Telangana      | Hyderabad  | 2163203 |
+| Gujarat        | Ahmedabad  | 2005572 |
+| West Bengal    | Kolkata    | 1616397 |
+| Tamil Nadu     | Chennai    | 1558574 |
+| Uttar Pradesh  | Lucknow    | 1418045 |
+| Kerala         | Kochi      |  965244 |
+| Rajasthan      | Jaipur     |  958529 |
+| Madhya Pradesh | Bhopal     |  789407 |
+| Chandigarh     | Chandigarh |  707561 |
++----------------+------------+---------+
