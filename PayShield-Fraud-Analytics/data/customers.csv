@@ -1,0 +1,2001 @@
+customer_id,age,state
+1,58,Karnataka
+2,19,Gujarat
+3,35,Maharashtra
+4,32,Maharashtra
+5,65,Karnataka
+6,61,Gujarat
+7,52,Karnataka
+8,55,Delhi
+9,20,Karnataka
+10,23,Maharashtra
+11,32,Telangana
+12,56,Karnataka
+13,53,Maharashtra
+14,63,Gujarat
+15,62,Telangana
+16,44,Maharashtra
+17,46,Telangana
+18,35,Karnataka
+19,66,Maharashtra
+20,62,Delhi
+21,39,Tamil Nadu
+22,27,Maharashtra
+23,66,Tamil Nadu
+24,24,Karnataka
+25,42,Karnataka
+26,40,Tamil Nadu
+27,56,Tamil Nadu
+28,69,Karnataka
+29,64,Delhi
+30,52,Karnataka
+31,42,Karnataka
+32,53,Tamil Nadu
+33,58,Telangana
+34,41,Telangana
+35,30,Gujarat
+36,22,Karnataka
+37,60,Maharashtra
+38,67,Tamil Nadu
+39,23,Maharashtra
+40,24,Delhi
+41,35,Delhi
+42,58,Tamil Nadu
+43,28,Tamil Nadu
+44,40,Maharashtra
+45,60,Tamil Nadu
+46,62,Gujarat
+47,59,Karnataka
+48,56,Gujarat
+49,28,Telangana
+50,64,Maharashtra
+51,28,Delhi
+52,42,Tamil Nadu
+53,58,Gujarat
+54,53,Maharashtra
+55,61,Tamil Nadu
+56,67,Karnataka
+57,32,Karnataka
+58,69,Tamil Nadu
+59,43,Tamil Nadu
+60,22,Maharashtra
+61,54,Gujarat
+62,38,Maharashtra
+63,59,Delhi
+64,43,Gujarat
+65,47,Maharashtra
+66,34,Maharashtra
+67,33,Gujarat
+68,53,Telangana
+69,34,Gujarat
+70,55,Delhi
+71,55,Delhi
+72,41,Maharashtra
+73,26,Telangana
+74,49,Karnataka
+75,66,Karnataka
+76,25,Maharashtra
+77,58,Maharashtra
+78,68,Gujarat
+79,45,Telangana
+80,22,Delhi
+81,42,Telangana
+82,47,Telangana
+83,34,Telangana
+84,18,Gujarat
+85,64,Karnataka
+86,61,Telangana
+87,66,Tamil Nadu
+88,67,Gujarat
+89,39,Karnataka
+90,36,Delhi
+91,28,Delhi
+92,18,Gujarat
+93,64,Tamil Nadu
+94,50,Maharashtra
+95,50,Karnataka
+96,58,Tamil Nadu
+97,58,Telangana
+98,56,Maharashtra
+99,27,Tamil Nadu
+100,66,Maharashtra
+101,52,Telangana
+102,18,Telangana
+103,38,Delhi
+104,19,Karnataka
+105,41,Tamil Nadu
+106,33,Karnataka
+107,33,Telangana
+108,23,Karnataka
+109,64,Delhi
+110,70,Karnataka
+111,66,Telangana
+112,67,Maharashtra
+113,26,Gujarat
+114,48,Telangana
+115,28,Tamil Nadu
+116,51,Telangana
+117,45,Maharashtra
+118,52,Gujarat
+119,62,Maharashtra
+120,63,Tamil Nadu
+121,43,Gujarat
+122,59,Tamil Nadu
+123,46,Telangana
+124,46,Karnataka
+125,33,Maharashtra
+126,22,Tamil Nadu
+127,19,Telangana
+128,53,Maharashtra
+129,55,Maharashtra
+130,18,Karnataka
+131,63,Gujarat
+132,21,Maharashtra
+133,22,Karnataka
+134,39,Karnataka
+135,50,Maharashtra
+136,35,Gujarat
+137,49,Maharashtra
+138,52,Maharashtra
+139,64,Telangana
+140,54,Delhi
+141,33,Delhi
+142,69,Delhi
+143,30,Karnataka
+144,24,Gujarat
+145,45,Tamil Nadu
+146,45,Delhi
+147,47,Gujarat
+148,21,Gujarat
+149,59,Gujarat
+150,24,Karnataka
+151,43,Gujarat
+152,39,Karnataka
+153,33,Maharashtra
+154,30,Telangana
+155,46,Maharashtra
+156,45,Maharashtra
+157,35,Delhi
+158,33,Karnataka
+159,46,Telangana
+160,24,Karnataka
+161,59,Telangana
+162,18,Karnataka
+163,66,Maharashtra
+164,28,Delhi
+165,49,Delhi
+166,31,Delhi
+167,21,Maharashtra
+168,42,Karnataka
+169,42,Tamil Nadu
+170,68,Delhi
+171,36,Delhi
+172,62,Gujarat
+173,68,Telangana
+174,60,Gujarat
+175,49,Maharashtra
+176,30,Tamil Nadu
+177,31,Karnataka
+178,55,Gujarat
+179,52,Karnataka
+180,65,Tamil Nadu
+181,21,Karnataka
+182,55,Delhi
+183,50,Telangana
+184,28,Karnataka
+185,50,Karnataka
+186,29,Karnataka
+187,56,Karnataka
+188,61,Maharashtra
+189,43,Karnataka
+190,54,Maharashtra
+191,55,Telangana
+192,20,Telangana
+193,23,Delhi
+194,60,Telangana
+195,54,Telangana
+196,38,Tamil Nadu
+197,31,Gujarat
+198,63,Tamil Nadu
+199,33,Tamil Nadu
+200,43,Maharashtra
+201,60,Gujarat
+202,37,Delhi
+203,38,Karnataka
+204,18,Delhi
+205,57,Telangana
+206,24,Karnataka
+207,52,Maharashtra
+208,50,Tamil Nadu
+209,26,Tamil Nadu
+210,22,Maharashtra
+211,41,Tamil Nadu
+212,28,Delhi
+213,52,Gujarat
+214,37,Telangana
+215,69,Gujarat
+216,51,Karnataka
+217,60,Telangana
+218,37,Gujarat
+219,24,Maharashtra
+220,34,Karnataka
+221,24,Gujarat
+222,53,Maharashtra
+223,35,Tamil Nadu
+224,56,Maharashtra
+225,63,Tamil Nadu
+226,31,Gujarat
+227,58,Tamil Nadu
+228,50,Delhi
+229,34,Karnataka
+230,23,Gujarat
+231,45,Tamil Nadu
+232,20,Karnataka
+233,39,Maharashtra
+234,58,Tamil Nadu
+235,28,Gujarat
+236,46,Telangana
+237,63,Delhi
+238,53,Karnataka
+239,25,Karnataka
+240,62,Maharashtra
+241,52,Karnataka
+242,41,Telangana
+243,53,Maharashtra
+244,45,Maharashtra
+245,20,Tamil Nadu
+246,41,Karnataka
+247,40,Maharashtra
+248,61,Maharashtra
+249,60,Karnataka
+250,40,Telangana
+251,44,Telangana
+252,65,Maharashtra
+253,33,Maharashtra
+254,69,Maharashtra
+255,44,Karnataka
+256,29,Gujarat
+257,39,Delhi
+258,69,Gujarat
+259,65,Maharashtra
+260,35,Maharashtra
+261,68,Gujarat
+262,24,Delhi
+263,20,Delhi
+264,32,Maharashtra
+265,70,Delhi
+266,40,Tamil Nadu
+267,70,Maharashtra
+268,32,Karnataka
+269,60,Maharashtra
+270,43,Tamil Nadu
+271,35,Karnataka
+272,67,Tamil Nadu
+273,40,Gujarat
+274,50,Delhi
+275,61,Telangana
+276,39,Karnataka
+277,25,Tamil Nadu
+278,29,Telangana
+279,34,Karnataka
+280,24,Telangana
+281,45,Tamil Nadu
+282,64,Tamil Nadu
+283,45,Telangana
+284,50,Karnataka
+285,42,Telangana
+286,30,Tamil Nadu
+287,20,Gujarat
+288,45,Karnataka
+289,51,Telangana
+290,61,Gujarat
+291,65,Gujarat
+292,60,Maharashtra
+293,41,Delhi
+294,22,Gujarat
+295,39,Telangana
+296,38,Gujarat
+297,25,Gujarat
+298,37,Telangana
+299,37,Gujarat
+300,44,Tamil Nadu
+301,43,Gujarat
+302,36,Telangana
+303,26,Maharashtra
+304,44,Gujarat
+305,42,Gujarat
+306,65,Maharashtra
+307,57,Telangana
+308,37,Delhi
+309,53,Karnataka
+310,37,Tamil Nadu
+311,31,Delhi
+312,68,Telangana
+313,56,Gujarat
+314,38,Delhi
+315,46,Delhi
+316,61,Maharashtra
+317,50,Delhi
+318,68,Gujarat
+319,28,Gujarat
+320,23,Tamil Nadu
+321,50,Gujarat
+322,58,Telangana
+323,39,Karnataka
+324,70,Maharashtra
+325,61,Tamil Nadu
+326,32,Maharashtra
+327,27,Karnataka
+328,20,Maharashtra
+329,48,Telangana
+330,67,Karnataka
+331,47,Delhi
+332,58,Telangana
+333,30,Gujarat
+334,62,Delhi
+335,49,Delhi
+336,33,Maharashtra
+337,59,Gujarat
+338,18,Karnataka
+339,67,Delhi
+340,32,Maharashtra
+341,69,Gujarat
+342,51,Delhi
+343,21,Telangana
+344,33,Karnataka
+345,47,Maharashtra
+346,69,Delhi
+347,60,Telangana
+348,53,Telangana
+349,38,Delhi
+350,57,Gujarat
+351,50,Delhi
+352,53,Delhi
+353,28,Gujarat
+354,48,Delhi
+355,34,Maharashtra
+356,58,Tamil Nadu
+357,67,Telangana
+358,49,Gujarat
+359,33,Tamil Nadu
+360,46,Karnataka
+361,63,Tamil Nadu
+362,33,Tamil Nadu
+363,39,Tamil Nadu
+364,52,Karnataka
+365,26,Maharashtra
+366,32,Delhi
+367,62,Maharashtra
+368,63,Maharashtra
+369,22,Delhi
+370,44,Tamil Nadu
+371,52,Delhi
+372,44,Karnataka
+373,31,Delhi
+374,42,Telangana
+375,62,Karnataka
+376,66,Telangana
+377,42,Delhi
+378,18,Tamil Nadu
+379,37,Delhi
+380,44,Telangana
+381,65,Gujarat
+382,52,Telangana
+383,32,Delhi
+384,32,Tamil Nadu
+385,45,Delhi
+386,19,Delhi
+387,39,Gujarat
+388,61,Delhi
+389,64,Maharashtra
+390,47,Maharashtra
+391,57,Telangana
+392,19,Delhi
+393,55,Telangana
+394,60,Karnataka
+395,23,Gujarat
+396,45,Maharashtra
+397,47,Maharashtra
+398,21,Tamil Nadu
+399,42,Tamil Nadu
+400,31,Delhi
+401,38,Tamil Nadu
+402,66,Delhi
+403,35,Delhi
+404,34,Karnataka
+405,48,Karnataka
+406,65,Telangana
+407,21,Tamil Nadu
+408,32,Gujarat
+409,22,Gujarat
+410,20,Karnataka
+411,33,Maharashtra
+412,19,Telangana
+413,27,Maharashtra
+414,26,Delhi
+415,60,Karnataka
+416,54,Maharashtra
+417,47,Gujarat
+418,34,Tamil Nadu
+419,28,Telangana
+420,56,Gujarat
+421,63,Karnataka
+422,67,Maharashtra
+423,37,Karnataka
+424,55,Karnataka
+425,37,Telangana
+426,61,Delhi
+427,43,Gujarat
+428,30,Karnataka
+429,55,Gujarat
+430,58,Maharashtra
+431,24,Gujarat
+432,67,Tamil Nadu
+433,61,Telangana
+434,69,Karnataka
+435,68,Telangana
+436,68,Karnataka
+437,40,Telangana
+438,45,Gujarat
+439,41,Karnataka
+440,50,Gujarat
+441,39,Karnataka
+442,44,Delhi
+443,24,Delhi
+444,41,Gujarat
+445,47,Gujarat
+446,27,Delhi
+447,29,Gujarat
+448,51,Gujarat
+449,35,Telangana
+450,69,Telangana
+451,67,Delhi
+452,47,Delhi
+453,70,Gujarat
+454,55,Tamil Nadu
+455,38,Maharashtra
+456,23,Tamil Nadu
+457,46,Maharashtra
+458,66,Delhi
+459,54,Telangana
+460,60,Delhi
+461,39,Karnataka
+462,49,Tamil Nadu
+463,29,Delhi
+464,31,Tamil Nadu
+465,69,Tamil Nadu
+466,39,Tamil Nadu
+467,56,Gujarat
+468,35,Telangana
+469,18,Telangana
+470,30,Karnataka
+471,33,Gujarat
+472,44,Delhi
+473,53,Maharashtra
+474,62,Delhi
+475,59,Gujarat
+476,49,Delhi
+477,68,Karnataka
+478,23,Tamil Nadu
+479,32,Delhi
+480,62,Maharashtra
+481,37,Gujarat
+482,55,Tamil Nadu
+483,48,Telangana
+484,51,Tamil Nadu
+485,45,Gujarat
+486,53,Tamil Nadu
+487,40,Gujarat
+488,47,Tamil Nadu
+489,37,Tamil Nadu
+490,32,Karnataka
+491,64,Maharashtra
+492,38,Karnataka
+493,65,Telangana
+494,66,Gujarat
+495,29,Maharashtra
+496,31,Gujarat
+497,48,Tamil Nadu
+498,64,Telangana
+499,66,Telangana
+500,56,Tamil Nadu
+501,24,Maharashtra
+502,36,Maharashtra
+503,41,Maharashtra
+504,37,Karnataka
+505,63,Telangana
+506,26,Tamil Nadu
+507,20,Karnataka
+508,53,Tamil Nadu
+509,62,Maharashtra
+510,58,Delhi
+511,24,Karnataka
+512,54,Tamil Nadu
+513,48,Delhi
+514,46,Tamil Nadu
+515,29,Karnataka
+516,34,Delhi
+517,25,Karnataka
+518,43,Delhi
+519,22,Telangana
+520,58,Gujarat
+521,21,Maharashtra
+522,27,Telangana
+523,37,Karnataka
+524,33,Karnataka
+525,53,Delhi
+526,56,Telangana
+527,68,Telangana
+528,32,Telangana
+529,42,Delhi
+530,46,Tamil Nadu
+531,55,Delhi
+532,37,Telangana
+533,57,Karnataka
+534,57,Gujarat
+535,24,Maharashtra
+536,58,Maharashtra
+537,34,Gujarat
+538,23,Maharashtra
+539,33,Maharashtra
+540,53,Karnataka
+541,28,Karnataka
+542,44,Delhi
+543,62,Telangana
+544,48,Tamil Nadu
+545,20,Maharashtra
+546,36,Gujarat
+547,36,Gujarat
+548,47,Karnataka
+549,61,Maharashtra
+550,34,Gujarat
+551,55,Gujarat
+552,69,Maharashtra
+553,45,Karnataka
+554,52,Maharashtra
+555,59,Maharashtra
+556,35,Maharashtra
+557,22,Karnataka
+558,28,Tamil Nadu
+559,56,Gujarat
+560,70,Telangana
+561,36,Delhi
+562,25,Delhi
+563,62,Tamil Nadu
+564,62,Delhi
+565,35,Telangana
+566,52,Delhi
+567,46,Karnataka
+568,56,Karnataka
+569,45,Gujarat
+570,38,Telangana
+571,34,Karnataka
+572,23,Maharashtra
+573,61,Telangana
+574,55,Karnataka
+575,66,Gujarat
+576,70,Tamil Nadu
+577,54,Karnataka
+578,66,Maharashtra
+579,48,Telangana
+580,59,Delhi
+581,35,Maharashtra
+582,55,Delhi
+583,58,Delhi
+584,23,Delhi
+585,40,Delhi
+586,39,Tamil Nadu
+587,60,Karnataka
+588,28,Tamil Nadu
+589,44,Gujarat
+590,49,Tamil Nadu
+591,60,Delhi
+592,70,Telangana
+593,20,Delhi
+594,23,Tamil Nadu
+595,34,Tamil Nadu
+596,25,Delhi
+597,50,Karnataka
+598,60,Telangana
+599,47,Delhi
+600,21,Maharashtra
+601,51,Tamil Nadu
+602,57,Delhi
+603,58,Delhi
+604,66,Karnataka
+605,31,Tamil Nadu
+606,53,Maharashtra
+607,36,Delhi
+608,62,Delhi
+609,25,Karnataka
+610,58,Telangana
+611,69,Maharashtra
+612,63,Maharashtra
+613,37,Telangana
+614,18,Telangana
+615,44,Karnataka
+616,32,Karnataka
+617,47,Karnataka
+618,59,Maharashtra
+619,49,Gujarat
+620,36,Telangana
+621,63,Tamil Nadu
+622,44,Delhi
+623,48,Maharashtra
+624,47,Telangana
+625,27,Delhi
+626,30,Telangana
+627,50,Gujarat
+628,26,Karnataka
+629,35,Delhi
+630,39,Telangana
+631,35,Karnataka
+632,36,Gujarat
+633,37,Telangana
+634,55,Gujarat
+635,49,Maharashtra
+636,46,Telangana
+637,48,Tamil Nadu
+638,39,Telangana
+639,66,Telangana
+640,42,Delhi
+641,38,Maharashtra
+642,62,Maharashtra
+643,54,Delhi
+644,32,Delhi
+645,20,Tamil Nadu
+646,65,Delhi
+647,63,Delhi
+648,42,Gujarat
+649,68,Gujarat
+650,27,Delhi
+651,20,Maharashtra
+652,50,Telangana
+653,39,Karnataka
+654,46,Karnataka
+655,51,Delhi
+656,18,Gujarat
+657,27,Delhi
+658,59,Maharashtra
+659,22,Delhi
+660,68,Tamil Nadu
+661,39,Telangana
+662,62,Delhi
+663,59,Karnataka
+664,39,Gujarat
+665,52,Delhi
+666,38,Gujarat
+667,63,Delhi
+668,52,Karnataka
+669,57,Karnataka
+670,33,Gujarat
+671,61,Tamil Nadu
+672,32,Gujarat
+673,23,Delhi
+674,24,Gujarat
+675,63,Karnataka
+676,46,Maharashtra
+677,62,Tamil Nadu
+678,19,Karnataka
+679,38,Karnataka
+680,36,Tamil Nadu
+681,41,Delhi
+682,27,Maharashtra
+683,51,Delhi
+684,54,Gujarat
+685,68,Maharashtra
+686,28,Maharashtra
+687,23,Telangana
+688,42,Telangana
+689,61,Maharashtra
+690,49,Telangana
+691,27,Maharashtra
+692,47,Gujarat
+693,34,Delhi
+694,34,Gujarat
+695,18,Delhi
+696,36,Gujarat
+697,52,Maharashtra
+698,22,Delhi
+699,40,Telangana
+700,37,Gujarat
+701,45,Gujarat
+702,34,Delhi
+703,37,Maharashtra
+704,42,Delhi
+705,24,Maharashtra
+706,42,Telangana
+707,40,Telangana
+708,36,Gujarat
+709,36,Karnataka
+710,60,Delhi
+711,35,Karnataka
+712,54,Gujarat
+713,67,Gujarat
+714,21,Telangana
+715,65,Delhi
+716,36,Maharashtra
+717,56,Tamil Nadu
+718,32,Gujarat
+719,30,Telangana
+720,34,Gujarat
+721,66,Gujarat
+722,67,Gujarat
+723,61,Maharashtra
+724,58,Karnataka
+725,58,Gujarat
+726,20,Tamil Nadu
+727,68,Delhi
+728,20,Telangana
+729,41,Gujarat
+730,26,Karnataka
+731,36,Tamil Nadu
+732,65,Delhi
+733,29,Maharashtra
+734,26,Telangana
+735,41,Telangana
+736,50,Tamil Nadu
+737,28,Tamil Nadu
+738,70,Delhi
+739,69,Tamil Nadu
+740,65,Tamil Nadu
+741,69,Karnataka
+742,47,Karnataka
+743,27,Maharashtra
+744,61,Gujarat
+745,61,Delhi
+746,69,Telangana
+747,41,Karnataka
+748,68,Delhi
+749,18,Tamil Nadu
+750,52,Karnataka
+751,47,Tamil Nadu
+752,61,Gujarat
+753,61,Tamil Nadu
+754,55,Delhi
+755,70,Gujarat
+756,41,Karnataka
+757,61,Maharashtra
+758,48,Karnataka
+759,57,Telangana
+760,38,Telangana
+761,32,Gujarat
+762,22,Gujarat
+763,70,Delhi
+764,62,Tamil Nadu
+765,59,Delhi
+766,25,Maharashtra
+767,20,Karnataka
+768,37,Delhi
+769,25,Karnataka
+770,33,Telangana
+771,26,Delhi
+772,47,Tamil Nadu
+773,60,Gujarat
+774,62,Telangana
+775,44,Telangana
+776,65,Gujarat
+777,27,Delhi
+778,59,Karnataka
+779,49,Telangana
+780,44,Tamil Nadu
+781,20,Gujarat
+782,41,Maharashtra
+783,46,Delhi
+784,33,Tamil Nadu
+785,24,Gujarat
+786,41,Telangana
+787,59,Tamil Nadu
+788,21,Delhi
+789,35,Maharashtra
+790,25,Delhi
+791,23,Gujarat
+792,31,Gujarat
+793,58,Telangana
+794,19,Karnataka
+795,68,Tamil Nadu
+796,33,Maharashtra
+797,68,Telangana
+798,31,Karnataka
+799,66,Telangana
+800,31,Telangana
+801,31,Maharashtra
+802,39,Maharashtra
+803,68,Telangana
+804,18,Tamil Nadu
+805,27,Maharashtra
+806,52,Tamil Nadu
+807,69,Maharashtra
+808,25,Gujarat
+809,19,Maharashtra
+810,18,Tamil Nadu
+811,68,Maharashtra
+812,55,Tamil Nadu
+813,19,Maharashtra
+814,34,Karnataka
+815,26,Gujarat
+816,44,Telangana
+817,25,Gujarat
+818,22,Delhi
+819,46,Tamil Nadu
+820,50,Telangana
+821,24,Delhi
+822,50,Maharashtra
+823,57,Karnataka
+824,64,Gujarat
+825,51,Tamil Nadu
+826,47,Gujarat
+827,19,Karnataka
+828,48,Delhi
+829,45,Gujarat
+830,24,Delhi
+831,63,Delhi
+832,22,Karnataka
+833,38,Telangana
+834,27,Karnataka
+835,26,Tamil Nadu
+836,57,Gujarat
+837,55,Telangana
+838,63,Tamil Nadu
+839,42,Telangana
+840,51,Tamil Nadu
+841,47,Telangana
+842,56,Delhi
+843,24,Gujarat
+844,25,Gujarat
+845,59,Telangana
+846,64,Maharashtra
+847,45,Delhi
+848,32,Delhi
+849,39,Delhi
+850,43,Delhi
+851,64,Karnataka
+852,38,Delhi
+853,38,Gujarat
+854,34,Tamil Nadu
+855,27,Gujarat
+856,48,Karnataka
+857,23,Karnataka
+858,23,Delhi
+859,24,Gujarat
+860,65,Tamil Nadu
+861,69,Maharashtra
+862,53,Karnataka
+863,55,Telangana
+864,53,Tamil Nadu
+865,60,Karnataka
+866,44,Tamil Nadu
+867,60,Delhi
+868,64,Karnataka
+869,36,Telangana
+870,37,Tamil Nadu
+871,24,Telangana
+872,50,Maharashtra
+873,27,Gujarat
+874,48,Maharashtra
+875,24,Tamil Nadu
+876,53,Tamil Nadu
+877,25,Tamil Nadu
+878,54,Maharashtra
+879,69,Delhi
+880,53,Telangana
+881,57,Gujarat
+882,59,Telangana
+883,19,Telangana
+884,60,Gujarat
+885,35,Karnataka
+886,29,Tamil Nadu
+887,62,Tamil Nadu
+888,39,Tamil Nadu
+889,18,Maharashtra
+890,27,Telangana
+891,60,Delhi
+892,22,Maharashtra
+893,65,Gujarat
+894,19,Karnataka
+895,65,Telangana
+896,31,Delhi
+897,44,Delhi
+898,39,Maharashtra
+899,41,Tamil Nadu
+900,64,Tamil Nadu
+901,67,Telangana
+902,56,Karnataka
+903,21,Maharashtra
+904,28,Telangana
+905,21,Gujarat
+906,23,Tamil Nadu
+907,46,Gujarat
+908,45,Delhi
+909,56,Delhi
+910,44,Tamil Nadu
+911,31,Telangana
+912,25,Tamil Nadu
+913,45,Karnataka
+914,36,Gujarat
+915,61,Telangana
+916,49,Telangana
+917,60,Tamil Nadu
+918,20,Maharashtra
+919,43,Telangana
+920,21,Karnataka
+921,31,Tamil Nadu
+922,31,Maharashtra
+923,66,Tamil Nadu
+924,36,Tamil Nadu
+925,25,Karnataka
+926,49,Gujarat
+927,45,Maharashtra
+928,26,Delhi
+929,52,Gujarat
+930,32,Telangana
+931,53,Gujarat
+932,69,Tamil Nadu
+933,22,Delhi
+934,65,Karnataka
+935,45,Karnataka
+936,47,Karnataka
+937,38,Telangana
+938,45,Telangana
+939,43,Gujarat
+940,58,Delhi
+941,36,Karnataka
+942,43,Karnataka
+943,38,Maharashtra
+944,69,Telangana
+945,47,Gujarat
+946,41,Karnataka
+947,45,Karnataka
+948,33,Delhi
+949,55,Delhi
+950,51,Karnataka
+951,43,Tamil Nadu
+952,65,Tamil Nadu
+953,32,Tamil Nadu
+954,67,Maharashtra
+955,22,Telangana
+956,58,Karnataka
+957,51,Telangana
+958,30,Tamil Nadu
+959,40,Gujarat
+960,70,Gujarat
+961,70,Maharashtra
+962,33,Karnataka
+963,27,Tamil Nadu
+964,30,Maharashtra
+965,56,Maharashtra
+966,66,Gujarat
+967,22,Maharashtra
+968,67,Gujarat
+969,49,Delhi
+970,66,Telangana
+971,66,Telangana
+972,46,Gujarat
+973,54,Gujarat
+974,58,Telangana
+975,38,Gujarat
+976,38,Maharashtra
+977,46,Karnataka
+978,48,Delhi
+979,58,Tamil Nadu
+980,68,Tamil Nadu
+981,55,Karnataka
+982,40,Telangana
+983,22,Tamil Nadu
+984,47,Delhi
+985,20,Karnataka
+986,41,Tamil Nadu
+987,22,Gujarat
+988,23,Telangana
+989,56,Telangana
+990,42,Delhi
+991,55,Telangana
+992,68,Gujarat
+993,20,Delhi
+994,69,Telangana
+995,59,Maharashtra
+996,38,Telangana
+997,48,Telangana
+998,27,Karnataka
+999,46,Karnataka
+1000,69,Tamil Nadu
+1001,63,Karnataka
+1002,50,Gujarat
+1003,29,Karnataka
+1004,33,Gujarat
+1005,46,Delhi
+1006,51,Telangana
+1007,57,Maharashtra
+1008,41,Tamil Nadu
+1009,36,Delhi
+1010,44,Tamil Nadu
+1011,61,Telangana
+1012,21,Gujarat
+1013,59,Tamil Nadu
+1014,22,Tamil Nadu
+1015,24,Telangana
+1016,61,Delhi
+1017,36,Tamil Nadu
+1018,64,Gujarat
+1019,56,Maharashtra
+1020,39,Karnataka
+1021,55,Gujarat
+1022,27,Tamil Nadu
+1023,37,Gujarat
+1024,62,Gujarat
+1025,43,Maharashtra
+1026,56,Gujarat
+1027,23,Tamil Nadu
+1028,53,Delhi
+1029,59,Tamil Nadu
+1030,70,Maharashtra
+1031,60,Gujarat
+1032,65,Gujarat
+1033,51,Karnataka
+1034,59,Gujarat
+1035,45,Telangana
+1036,41,Karnataka
+1037,41,Tamil Nadu
+1038,29,Maharashtra
+1039,39,Delhi
+1040,30,Maharashtra
+1041,26,Maharashtra
+1042,22,Tamil Nadu
+1043,68,Karnataka
+1044,50,Telangana
+1045,65,Telangana
+1046,20,Gujarat
+1047,39,Telangana
+1048,26,Telangana
+1049,42,Maharashtra
+1050,28,Maharashtra
+1051,62,Telangana
+1052,69,Maharashtra
+1053,64,Delhi
+1054,20,Delhi
+1055,41,Gujarat
+1056,64,Maharashtra
+1057,46,Telangana
+1058,36,Gujarat
+1059,68,Delhi
+1060,32,Telangana
+1061,33,Tamil Nadu
+1062,69,Delhi
+1063,30,Tamil Nadu
+1064,61,Telangana
+1065,46,Delhi
+1066,67,Tamil Nadu
+1067,67,Delhi
+1068,50,Telangana
+1069,44,Maharashtra
+1070,70,Maharashtra
+1071,69,Telangana
+1072,26,Tamil Nadu
+1073,21,Gujarat
+1074,48,Tamil Nadu
+1075,53,Karnataka
+1076,63,Telangana
+1077,25,Tamil Nadu
+1078,23,Maharashtra
+1079,35,Delhi
+1080,50,Maharashtra
+1081,45,Karnataka
+1082,32,Delhi
+1083,40,Karnataka
+1084,44,Karnataka
+1085,43,Telangana
+1086,41,Maharashtra
+1087,42,Karnataka
+1088,41,Maharashtra
+1089,19,Tamil Nadu
+1090,24,Gujarat
+1091,59,Tamil Nadu
+1092,68,Maharashtra
+1093,26,Karnataka
+1094,36,Delhi
+1095,62,Maharashtra
+1096,66,Gujarat
+1097,48,Delhi
+1098,57,Karnataka
+1099,23,Karnataka
+1100,34,Maharashtra
+1101,27,Telangana
+1102,64,Telangana
+1103,51,Delhi
+1104,25,Tamil Nadu
+1105,33,Tamil Nadu
+1106,25,Karnataka
+1107,33,Delhi
+1108,58,Telangana
+1109,47,Karnataka
+1110,25,Delhi
+1111,56,Telangana
+1112,19,Gujarat
+1113,50,Telangana
+1114,33,Gujarat
+1115,27,Tamil Nadu
+1116,45,Karnataka
+1117,57,Tamil Nadu
+1118,33,Telangana
+1119,44,Maharashtra
+1120,60,Gujarat
+1121,23,Telangana
+1122,41,Karnataka
+1123,51,Telangana
+1124,50,Telangana
+1125,53,Karnataka
+1126,42,Delhi
+1127,20,Gujarat
+1128,42,Tamil Nadu
+1129,34,Gujarat
+1130,19,Tamil Nadu
+1131,68,Karnataka
+1132,40,Maharashtra
+1133,64,Gujarat
+1134,58,Karnataka
+1135,67,Telangana
+1136,65,Tamil Nadu
+1137,26,Karnataka
+1138,40,Telangana
+1139,39,Gujarat
+1140,29,Gujarat
+1141,47,Gujarat
+1142,48,Gujarat
+1143,29,Maharashtra
+1144,22,Gujarat
+1145,67,Delhi
+1146,20,Tamil Nadu
+1147,30,Karnataka
+1148,68,Maharashtra
+1149,20,Tamil Nadu
+1150,37,Telangana
+1151,43,Telangana
+1152,48,Tamil Nadu
+1153,20,Gujarat
+1154,30,Tamil Nadu
+1155,40,Karnataka
+1156,59,Tamil Nadu
+1157,35,Karnataka
+1158,69,Tamil Nadu
+1159,45,Delhi
+1160,65,Delhi
+1161,42,Tamil Nadu
+1162,29,Delhi
+1163,62,Delhi
+1164,41,Telangana
+1165,35,Karnataka
+1166,64,Delhi
+1167,23,Delhi
+1168,56,Maharashtra
+1169,52,Tamil Nadu
+1170,38,Karnataka
+1171,23,Tamil Nadu
+1172,60,Tamil Nadu
+1173,37,Delhi
+1174,56,Gujarat
+1175,45,Maharashtra
+1176,62,Delhi
+1177,40,Delhi
+1178,20,Gujarat
+1179,40,Telangana
+1180,45,Tamil Nadu
+1181,58,Karnataka
+1182,22,Gujarat
+1183,58,Delhi
+1184,41,Telangana
+1185,69,Gujarat
+1186,61,Maharashtra
+1187,19,Maharashtra
+1188,56,Gujarat
+1189,68,Delhi
+1190,20,Maharashtra
+1191,22,Maharashtra
+1192,67,Gujarat
+1193,41,Tamil Nadu
+1194,42,Telangana
+1195,20,Telangana
+1196,27,Gujarat
+1197,46,Tamil Nadu
+1198,41,Delhi
+1199,66,Karnataka
+1200,54,Maharashtra
+1201,51,Tamil Nadu
+1202,43,Tamil Nadu
+1203,59,Tamil Nadu
+1204,33,Karnataka
+1205,19,Gujarat
+1206,29,Delhi
+1207,51,Delhi
+1208,53,Karnataka
+1209,34,Tamil Nadu
+1210,63,Delhi
+1211,31,Telangana
+1212,36,Gujarat
+1213,49,Maharashtra
+1214,25,Maharashtra
+1215,22,Delhi
+1216,29,Gujarat
+1217,46,Karnataka
+1218,69,Gujarat
+1219,38,Gujarat
+1220,40,Gujarat
+1221,22,Telangana
+1222,52,Tamil Nadu
+1223,37,Maharashtra
+1224,63,Gujarat
+1225,62,Gujarat
+1226,29,Tamil Nadu
+1227,50,Maharashtra
+1228,25,Maharashtra
+1229,68,Maharashtra
+1230,33,Delhi
+1231,19,Tamil Nadu
+1232,53,Telangana
+1233,41,Delhi
+1234,69,Telangana
+1235,26,Telangana
+1236,23,Karnataka
+1237,37,Delhi
+1238,63,Gujarat
+1239,48,Telangana
+1240,44,Delhi
+1241,70,Telangana
+1242,22,Maharashtra
+1243,38,Gujarat
+1244,22,Delhi
+1245,47,Gujarat
+1246,51,Tamil Nadu
+1247,26,Telangana
+1248,58,Telangana
+1249,29,Maharashtra
+1250,45,Telangana
+1251,21,Karnataka
+1252,51,Maharashtra
+1253,37,Maharashtra
+1254,28,Tamil Nadu
+1255,63,Maharashtra
+1256,40,Telangana
+1257,36,Karnataka
+1258,34,Maharashtra
+1259,58,Telangana
+1260,35,Maharashtra
+1261,58,Tamil Nadu
+1262,57,Telangana
+1263,23,Telangana
+1264,59,Maharashtra
+1265,55,Telangana
+1266,27,Maharashtra
+1267,60,Telangana
+1268,64,Telangana
+1269,39,Telangana
+1270,20,Karnataka
+1271,23,Karnataka
+1272,59,Telangana
+1273,34,Gujarat
+1274,31,Telangana
+1275,44,Telangana
+1276,58,Karnataka
+1277,49,Gujarat
+1278,52,Tamil Nadu
+1279,59,Tamil Nadu
+1280,48,Maharashtra
+1281,69,Gujarat
+1282,43,Tamil Nadu
+1283,47,Karnataka
+1284,62,Karnataka
+1285,28,Delhi
+1286,44,Delhi
+1287,47,Maharashtra
+1288,39,Telangana
+1289,27,Tamil Nadu
+1290,63,Tamil Nadu
+1291,64,Tamil Nadu
+1292,43,Maharashtra
+1293,66,Tamil Nadu
+1294,50,Telangana
+1295,24,Tamil Nadu
+1296,33,Delhi
+1297,25,Tamil Nadu
+1298,46,Maharashtra
+1299,27,Karnataka
+1300,21,Tamil Nadu
+1301,42,Telangana
+1302,44,Maharashtra
+1303,28,Tamil Nadu
+1304,54,Gujarat
+1305,38,Maharashtra
+1306,66,Maharashtra
+1307,49,Telangana
+1308,47,Delhi
+1309,37,Delhi
+1310,19,Karnataka
+1311,43,Telangana
+1312,47,Maharashtra
+1313,31,Telangana
+1314,40,Karnataka
+1315,21,Tamil Nadu
+1316,49,Telangana
+1317,59,Gujarat
+1318,48,Tamil Nadu
+1319,52,Karnataka
+1320,24,Delhi
+1321,26,Tamil Nadu
+1322,64,Tamil Nadu
+1323,66,Delhi
+1324,41,Karnataka
+1325,43,Karnataka
+1326,54,Telangana
+1327,30,Tamil Nadu
+1328,53,Tamil Nadu
+1329,22,Delhi
+1330,50,Delhi
+1331,66,Telangana
+1332,35,Telangana
+1333,61,Telangana
+1334,25,Maharashtra
+1335,24,Delhi
+1336,41,Tamil Nadu
+1337,53,Tamil Nadu
+1338,66,Maharashtra
+1339,30,Telangana
+1340,50,Delhi
+1341,50,Karnataka
+1342,20,Karnataka
+1343,26,Gujarat
+1344,39,Delhi
+1345,51,Delhi
+1346,27,Telangana
+1347,50,Maharashtra
+1348,38,Telangana
+1349,38,Maharashtra
+1350,43,Telangana
+1351,65,Tamil Nadu
+1352,55,Tamil Nadu
+1353,50,Telangana
+1354,52,Delhi
+1355,63,Telangana
+1356,37,Delhi
+1357,70,Karnataka
+1358,41,Tamil Nadu
+1359,61,Karnataka
+1360,44,Telangana
+1361,37,Gujarat
+1362,62,Gujarat
+1363,19,Telangana
+1364,48,Tamil Nadu
+1365,59,Telangana
+1366,54,Maharashtra
+1367,64,Karnataka
+1368,55,Delhi
+1369,28,Telangana
+1370,58,Gujarat
+1371,57,Delhi
+1372,27,Gujarat
+1373,33,Karnataka
+1374,54,Gujarat
+1375,25,Maharashtra
+1376,19,Delhi
+1377,38,Delhi
+1378,27,Delhi
+1379,62,Maharashtra
+1380,44,Telangana
+1381,67,Telangana
+1382,48,Gujarat
+1383,64,Karnataka
+1384,63,Maharashtra
+1385,51,Maharashtra
+1386,53,Tamil Nadu
+1387,60,Delhi
+1388,51,Delhi
+1389,38,Maharashtra
+1390,47,Telangana
+1391,39,Telangana
+1392,40,Gujarat
+1393,67,Gujarat
+1394,61,Gujarat
+1395,69,Gujarat
+1396,34,Telangana
+1397,48,Maharashtra
+1398,33,Tamil Nadu
+1399,53,Tamil Nadu
+1400,32,Tamil Nadu
+1401,67,Tamil Nadu
+1402,63,Maharashtra
+1403,62,Gujarat
+1404,49,Tamil Nadu
+1405,48,Tamil Nadu
+1406,53,Gujarat
+1407,35,Tamil Nadu
+1408,25,Telangana
+1409,61,Telangana
+1410,42,Delhi
+1411,70,Tamil Nadu
+1412,67,Maharashtra
+1413,36,Karnataka
+1414,36,Gujarat
+1415,23,Tamil Nadu
+1416,46,Gujarat
+1417,34,Gujarat
+1418,48,Maharashtra
+1419,30,Telangana
+1420,35,Telangana
+1421,62,Tamil Nadu
+1422,26,Karnataka
+1423,57,Gujarat
+1424,55,Maharashtra
+1425,33,Karnataka
+1426,60,Telangana
+1427,32,Gujarat
+1428,32,Karnataka
+1429,24,Delhi
+1430,39,Gujarat
+1431,48,Karnataka
+1432,61,Maharashtra
+1433,18,Telangana
+1434,28,Delhi
+1435,59,Delhi
+1436,48,Gujarat
+1437,30,Tamil Nadu
+1438,38,Tamil Nadu
+1439,59,Karnataka
+1440,67,Karnataka
+1441,59,Telangana
+1442,32,Telangana
+1443,65,Gujarat
+1444,20,Maharashtra
+1445,44,Maharashtra
+1446,20,Delhi
+1447,68,Delhi
+1448,29,Gujarat
+1449,36,Karnataka
+1450,18,Tamil Nadu
+1451,54,Telangana
+1452,24,Tamil Nadu
+1453,36,Delhi
+1454,59,Telangana
+1455,51,Delhi
+1456,26,Telangana
+1457,47,Tamil Nadu
+1458,30,Karnataka
+1459,39,Maharashtra
+1460,64,Delhi
+1461,59,Tamil Nadu
+1462,63,Maharashtra
+1463,18,Gujarat
+1464,39,Tamil Nadu
+1465,54,Gujarat
+1466,66,Maharashtra
+1467,29,Telangana
+1468,58,Delhi
+1469,70,Delhi
+1470,50,Tamil Nadu
+1471,23,Delhi
+1472,60,Karnataka
+1473,29,Maharashtra
+1474,48,Tamil Nadu
+1475,33,Karnataka
+1476,34,Delhi
+1477,33,Delhi
+1478,66,Tamil Nadu
+1479,39,Tamil Nadu
+1480,55,Gujarat
+1481,54,Karnataka
+1482,34,Gujarat
+1483,41,Gujarat
+1484,33,Karnataka
+1485,60,Karnataka
+1486,47,Tamil Nadu
+1487,28,Delhi
+1488,61,Telangana
+1489,63,Tamil Nadu
+1490,62,Karnataka
+1491,58,Tamil Nadu
+1492,41,Telangana
+1493,32,Maharashtra
+1494,26,Delhi
+1495,27,Delhi
+1496,65,Telangana
+1497,41,Delhi
+1498,62,Telangana
+1499,48,Telangana
+1500,69,Gujarat
+1501,70,Maharashtra
+1502,66,Maharashtra
+1503,61,Telangana
+1504,68,Karnataka
+1505,51,Delhi
+1506,51,Gujarat
+1507,41,Karnataka
+1508,54,Karnataka
+1509,21,Telangana
+1510,50,Maharashtra
+1511,54,Telangana
+1512,27,Maharashtra
+1513,38,Telangana
+1514,46,Karnataka
+1515,61,Maharashtra
+1516,63,Telangana
+1517,49,Karnataka
+1518,50,Delhi
+1519,69,Karnataka
+1520,47,Maharashtra
+1521,50,Delhi
+1522,47,Telangana
+1523,21,Telangana
+1524,47,Gujarat
+1525,69,Tamil Nadu
+1526,64,Karnataka
+1527,43,Tamil Nadu
+1528,70,Karnataka
+1529,65,Maharashtra
+1530,55,Karnataka
+1531,20,Delhi
+1532,40,Gujarat
+1533,22,Telangana
+1534,21,Karnataka
+1535,48,Karnataka
+1536,36,Delhi
+1537,29,Maharashtra
+1538,67,Gujarat
+1539,64,Gujarat
+1540,44,Tamil Nadu
+1541,42,Delhi
+1542,42,Delhi
+1543,23,Gujarat
+1544,60,Telangana
+1545,26,Gujarat
+1546,40,Karnataka
+1547,29,Telangana
+1548,43,Telangana
+1549,26,Gujarat
+1550,32,Karnataka
+1551,66,Karnataka
+1552,37,Delhi
+1553,61,Gujarat
+1554,52,Delhi
+1555,52,Delhi
+1556,70,Maharashtra
+1557,33,Delhi
+1558,40,Maharashtra
+1559,35,Maharashtra
+1560,64,Karnataka
+1561,20,Gujarat
+1562,44,Telangana
+1563,67,Karnataka
+1564,33,Maharashtra
+1565,22,Karnataka
+1566,56,Karnataka
+1567,46,Telangana
+1568,61,Gujarat
+1569,21,Maharashtra
+1570,65,Karnataka
+1571,43,Delhi
+1572,32,Telangana
+1573,31,Karnataka
+1574,26,Telangana
+1575,36,Maharashtra
+1576,70,Gujarat
+1577,54,Tamil Nadu
+1578,54,Telangana
+1579,67,Gujarat
+1580,70,Tamil Nadu
+1581,33,Tamil Nadu
+1582,27,Gujarat
+1583,51,Maharashtra
+1584,44,Tamil Nadu
+1585,35,Karnataka
+1586,53,Telangana
+1587,65,Maharashtra
+1588,58,Gujarat
+1589,45,Telangana
+1590,49,Karnataka
+1591,40,Gujarat
+1592,60,Delhi
+1593,68,Telangana
+1594,38,Gujarat
+1595,44,Delhi
+1596,27,Tamil Nadu
+1597,42,Maharashtra
+1598,66,Telangana
+1599,48,Maharashtra
+1600,32,Tamil Nadu
+1601,63,Maharashtra
+1602,69,Delhi
+1603,21,Telangana
+1604,44,Delhi
+1605,53,Telangana
+1606,26,Delhi
+1607,33,Tamil Nadu
+1608,31,Tamil Nadu
+1609,59,Karnataka
+1610,46,Tamil Nadu
+1611,23,Telangana
+1612,64,Maharashtra
+1613,21,Tamil Nadu
+1614,42,Gujarat
+1615,56,Telangana
+1616,20,Karnataka
+1617,30,Telangana
+1618,64,Gujarat
+1619,53,Maharashtra
+1620,48,Maharashtra
+1621,39,Tamil Nadu
+1622,18,Maharashtra
+1623,30,Gujarat
+1624,25,Gujarat
+1625,66,Delhi
+1626,33,Gujarat
+1627,56,Gujarat
+1628,31,Delhi
+1629,33,Telangana
+1630,38,Tamil Nadu
+1631,42,Delhi
+1632,52,Gujarat
+1633,40,Tamil Nadu
+1634,34,Tamil Nadu
+1635,50,Delhi
+1636,47,Karnataka
+1637,69,Gujarat
+1638,48,Tamil Nadu
+1639,31,Tamil Nadu
+1640,38,Delhi
+1641,20,Telangana
+1642,32,Gujarat
+1643,27,Karnataka
+1644,34,Telangana
+1645,55,Telangana
+1646,64,Delhi
+1647,36,Maharashtra
+1648,30,Tamil Nadu
+1649,32,Delhi
+1650,54,Maharashtra
+1651,49,Telangana
+1652,59,Gujarat
+1653,39,Tamil Nadu
+1654,66,Delhi
+1655,64,Gujarat
+1656,65,Delhi
+1657,47,Maharashtra
+1658,64,Tamil Nadu
+1659,28,Maharashtra
+1660,64,Telangana
+1661,49,Maharashtra
+1662,52,Gujarat
+1663,21,Telangana
+1664,20,Karnataka
+1665,70,Gujarat
+1666,21,Karnataka
+1667,44,Maharashtra
+1668,58,Maharashtra
+1669,22,Gujarat
+1670,27,Karnataka
+1671,31,Telangana
+1672,47,Tamil Nadu
+1673,21,Telangana
+1674,58,Gujarat
+1675,57,Delhi
+1676,60,Delhi
+1677,19,Karnataka
+1678,52,Telangana
+1679,44,Karnataka
+1680,19,Telangana
+1681,64,Tamil Nadu
+1682,52,Tamil Nadu
+1683,19,Telangana
+1684,70,Gujarat
+1685,61,Delhi
+1686,69,Maharashtra
+1687,24,Karnataka
+1688,51,Maharashtra
+1689,33,Maharashtra
+1690,57,Telangana
+1691,34,Tamil Nadu
+1692,35,Delhi
+1693,23,Tamil Nadu
+1694,43,Delhi
+1695,54,Maharashtra
+1696,62,Maharashtra
+1697,37,Gujarat
+1698,70,Karnataka
+1699,59,Gujarat
+1700,66,Karnataka
+1701,23,Delhi
+1702,42,Delhi
+1703,53,Delhi
+1704,21,Gujarat
+1705,18,Gujarat
+1706,28,Karnataka
+1707,49,Delhi
+1708,59,Tamil Nadu
+1709,54,Karnataka
+1710,51,Karnataka
+1711,32,Maharashtra
+1712,62,Telangana
+1713,48,Tamil Nadu
+1714,20,Karnataka
+1715,61,Tamil Nadu
+1716,52,Telangana
+1717,60,Karnataka
+1718,29,Tamil Nadu
+1719,19,Maharashtra
+1720,55,Maharashtra
+1721,66,Gujarat
+1722,70,Delhi
+1723,22,Tamil Nadu
+1724,28,Telangana
+1725,33,Telangana
+1726,42,Gujarat
+1727,52,Tamil Nadu
+1728,42,Gujarat
+1729,26,Gujarat
+1730,64,Karnataka
+1731,50,Gujarat
+1732,40,Karnataka
+1733,24,Delhi
+1734,32,Karnataka
+1735,39,Telangana
+1736,67,Telangana
+1737,56,Delhi
+1738,67,Tamil Nadu
+1739,19,Gujarat
+1740,35,Delhi
+1741,49,Maharashtra
+1742,40,Telangana
+1743,42,Delhi
+1744,29,Gujarat
+1745,55,Gujarat
+1746,42,Karnataka
+1747,67,Telangana
+1748,36,Maharashtra
+1749,63,Karnataka
+1750,23,Tamil Nadu
+1751,27,Delhi
+1752,63,Gujarat
+1753,27,Gujarat
+1754,42,Tamil Nadu
+1755,41,Karnataka
+1756,23,Karnataka
+1757,37,Delhi
+1758,41,Tamil Nadu
+1759,24,Maharashtra
+1760,23,Maharashtra
+1761,45,Delhi
+1762,53,Telangana
+1763,50,Delhi
+1764,24,Karnataka
+1765,23,Tamil Nadu
+1766,53,Karnataka
+1767,56,Telangana
+1768,68,Tamil Nadu
+1769,42,Karnataka
+1770,36,Delhi
+1771,42,Karnataka
+1772,64,Telangana
+1773,33,Telangana
+1774,51,Maharashtra
+1775,61,Delhi
+1776,28,Maharashtra
+1777,35,Tamil Nadu
+1778,35,Delhi
+1779,27,Karnataka
+1780,28,Delhi
+1781,35,Delhi
+1782,37,Delhi
+1783,68,Karnataka
+1784,41,Tamil Nadu
+1785,33,Gujarat
+1786,58,Delhi
+1787,56,Telangana
+1788,30,Delhi
+1789,24,Maharashtra
+1790,37,Karnataka
+1791,43,Tamil Nadu
+1792,57,Delhi
+1793,69,Tamil Nadu
+1794,46,Tamil Nadu
+1795,45,Gujarat
+1796,56,Maharashtra
+1797,37,Tamil Nadu
+1798,56,Gujarat
+1799,30,Delhi
+1800,38,Maharashtra
+1801,43,Tamil Nadu
+1802,36,Gujarat
+1803,62,Gujarat
+1804,49,Telangana
+1805,68,Maharashtra
+1806,38,Delhi
+1807,35,Delhi
+1808,41,Karnataka
+1809,54,Maharashtra
+1810,55,Telangana
+1811,29,Gujarat
+1812,67,Telangana
+1813,19,Gujarat
+1814,47,Gujarat
+1815,31,Delhi
+1816,69,Tamil Nadu
+1817,62,Karnataka
+1818,70,Delhi
+1819,61,Delhi
+1820,26,Gujarat
+1821,37,Maharashtra
+1822,34,Gujarat
+1823,27,Gujarat
+1824,45,Delhi
+1825,22,Delhi
+1826,56,Delhi
+1827,55,Delhi
+1828,52,Telangana
+1829,62,Delhi
+1830,52,Karnataka
+1831,68,Tamil Nadu
+1832,62,Telangana
+1833,56,Gujarat
+1834,23,Karnataka
+1835,67,Maharashtra
+1836,60,Gujarat
+1837,40,Maharashtra
+1838,59,Telangana
+1839,20,Telangana
+1840,59,Gujarat
+1841,59,Delhi
+1842,66,Tamil Nadu
+1843,68,Delhi
+1844,24,Karnataka
+1845,24,Tamil Nadu
+1846,32,Telangana
+1847,65,Telangana
+1848,53,Telangana
+1849,62,Telangana
+1850,32,Delhi
+1851,41,Delhi
+1852,47,Gujarat
+1853,55,Gujarat
+1854,50,Maharashtra
+1855,40,Karnataka
+1856,48,Karnataka
+1857,36,Delhi
+1858,23,Karnataka
+1859,64,Maharashtra
+1860,40,Tamil Nadu
+1861,39,Delhi
+1862,68,Maharashtra
+1863,51,Delhi
+1864,40,Delhi
+1865,24,Delhi
+1866,64,Gujarat
+1867,46,Tamil Nadu
+1868,22,Tamil Nadu
+1869,20,Gujarat
+1870,25,Karnataka
+1871,39,Gujarat
+1872,24,Gujarat
+1873,69,Maharashtra
+1874,65,Maharashtra
+1875,51,Maharashtra
+1876,53,Maharashtra
+1877,39,Telangana
+1878,45,Delhi
+1879,32,Delhi
+1880,58,Maharashtra
+1881,29,Gujarat
+1882,60,Delhi
+1883,43,Karnataka
+1884,65,Telangana
+1885,30,Delhi
+1886,55,Delhi
+1887,42,Karnataka
+1888,63,Maharashtra
+1889,31,Tamil Nadu
+1890,66,Gujarat
+1891,69,Karnataka
+1892,54,Karnataka
+1893,69,Telangana
+1894,29,Tamil Nadu
+1895,38,Maharashtra
+1896,47,Karnataka
+1897,34,Gujarat
+1898,49,Telangana
+1899,58,Tamil Nadu
+1900,56,Delhi
+1901,57,Delhi
+1902,55,Karnataka
+1903,40,Tamil Nadu
+1904,47,Telangana
+1905,29,Gujarat
+1906,63,Tamil Nadu
+1907,57,Telangana
+1908,23,Gujarat
+1909,26,Tamil Nadu
+1910,25,Maharashtra
+1911,37,Karnataka
+1912,29,Tamil Nadu
+1913,62,Maharashtra
+1914,50,Delhi
+1915,44,Telangana
+1916,26,Telangana
+1917,42,Delhi
+1918,29,Delhi
+1919,58,Telangana
+1920,62,Gujarat
+1921,29,Telangana
+1922,28,Delhi
+1923,36,Maharashtra
+1924,29,Tamil Nadu
+1925,46,Telangana
+1926,21,Tamil Nadu
+1927,18,Delhi
+1928,26,Maharashtra
+1929,70,Delhi
+1930,53,Telangana
+1931,59,Delhi
+1932,44,Gujarat
+1933,49,Delhi
+1934,63,Delhi
+1935,49,Maharashtra
+1936,23,Telangana
+1937,19,Maharashtra
+1938,36,Karnataka
+1939,35,Maharashtra
+1940,52,Tamil Nadu
+1941,28,Delhi
+1942,54,Gujarat
+1943,67,Delhi
+1944,53,Telangana
+1945,25,Telangana
+1946,25,Tamil Nadu
+1947,67,Telangana
+1948,70,Tamil Nadu
+1949,52,Karnataka
+1950,66,Gujarat
+1951,46,Telangana
+1952,31,Delhi
+1953,24,Gujarat
+1954,59,Maharashtra
+1955,37,Karnataka
+1956,46,Tamil Nadu
+1957,40,Karnataka
+1958,46,Karnataka
+1959,67,Maharashtra
+1960,31,Gujarat
+1961,55,Gujarat
+1962,40,Gujarat
+1963,57,Gujarat
+1964,45,Maharashtra
+1965,57,Maharashtra
+1966,68,Maharashtra
+1967,70,Maharashtra
+1968,69,Karnataka
+1969,54,Tamil Nadu
+1970,52,Tamil Nadu
+1971,56,Telangana
+1972,28,Tamil Nadu
+1973,63,Tamil Nadu
+1974,36,Telangana
+1975,35,Telangana
+1976,61,Karnataka
+1977,26,Delhi
+1978,21,Tamil Nadu
+1979,59,Maharashtra
+1980,62,Maharashtra
+1981,33,Maharashtra
+1982,63,Tamil Nadu
+1983,33,Gujarat
+1984,43,Delhi
+1985,27,Telangana
+1986,58,Tamil Nadu
+1987,58,Delhi
+1988,42,Delhi
+1989,22,Gujarat
+1990,68,Karnataka
+1991,43,Telangana
+1992,65,Tamil Nadu
+1993,62,Tamil Nadu
+1994,47,Delhi
+1995,38,Telangana
+1996,18,Gujarat
+1997,23,Gujarat
+1998,47,Gujarat
+1999,60,Gujarat
+2000,40,Karnataka
